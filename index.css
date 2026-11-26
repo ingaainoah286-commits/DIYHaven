@@ -11,39 +11,125 @@ center {
 
 }
 
+.navbar {
 
 
-item6 {
+    display: flex; 
+
+    align-items: center; 
+
+    gap: 15px; 
+
+    padding: 10px 20px; 
+
+    background-color: #dddddd; 
+
+} 
+
+.logo { 
+
+    height: 60px; 
+
+    width: auto; 
+
+} 
+
+.navbutton { 
+
+    text-decoration: none; 
+
+    color: black; 
+
+    background-color: white; 
+
+    padding: 10px 15px; 
+
+    border-radius: 5px; 
+
+} 
+
+.navbutton:hover { 
+
+    background-color: #cccccc; 
+
+} 
+
+.container { 
+
+display: grid; 
+
+grid-template-columns: repeat(3, 1fr); 
+
+gap: 10px; 
+
+width: 80%; 
+
+margin: 30px auto;
+} 
+
+.container div { 
+
+background-color: #eeeeee; 
+
+padding: 10px; 
+
+height: 180px; 
+
+border-radius: 8px; 
+
+} 
+
+.ContIMG { 
+
+width: 100%; 
+
+height: 100%; 
+
+object-fit: contain; 
+
+}
+
+.ContIMG:hover { 
+
+opacity: 0.8; 
+
+cursor: pointer; 
+
+}
+
+
+
+.item6 {
 
     width: 100%;
 
 }
 
-item5 {
+.item5 {
 
     width: 100%;
 
 }
 
-item4 { 
+.item4 { 
 
     width: 100%;
 
 }
 
-item3 {
+.item3 {
 
     width: 100%;
 
 }
 
-item2 {
+.item2 {
 
     width: 100%;
 
 }
 
-item1 {
+.item1 {
 
     width: 100%;
 

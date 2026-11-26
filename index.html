@@ -14,7 +14,48 @@
 
     .body {
         background-color: rgb(219, 199, 175);
+        margin: 0;
+        padding: 0;
+        min-height: 100vh;
+
     }
+
+    /*vurderer å slette denne her eller få det til å smashe med main*/
+
+    .page-container {
+        display: flex;
+        flex-direction: row;
+        width: 100;
+        height: 10vh;
+
+    }
+
+    .header {
+        background-image: url('EgneBilder/DivHaven_Header.png');
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+        min-height: 100vh;
+        margin: 0;
+
+    }
+
+    /*lage id for disse, like hell no yej må figure out hvor å ligge og organisere alle disse her til sammen fordi jeg plokka de opp fra gemini.*/
+
+    
+    .content-side h1 {
+        margin-bottom: 20px;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+
+    }
+
+    .content-side button {
+        padding: 10px 20px;
+        cursor: pointer;
+
+    }
+
+    /*til her*/
 
     .wrapper{
         max-height:120px;
@@ -157,6 +198,9 @@
         color: white;
         border: none;
         border-radius: 5px;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        
     }
 
     /* 2. STYLING AV SIDE-VINDUET (THE SLIDE-IN CART) */
@@ -279,14 +323,37 @@
     <div class="layout"></div>
     <div class="grid-container"></div>
 
-    <!-- HTML: Elementene våre -->
-    <button class="handlekurv-knapp" id="aapneKurv">🛒 Vis handlekurv</button>
+   <div class="page-container">
 
-    <div class="side-vindu" id="handlekurvVindu">
-        <button class="lukk-knapp" id="lukkKurv">&times;</button>
-        <h2>Din Handlekurv</h2>
-        <p>Kurven er tom...</p>
+    <div class="content-side">
+
     </div>
+   </div>
+
+    <header>
+
+          <!-- HTML: Elementene våre -->
+
+
+          <img src="EgneBilder/DivHaven_Header.png">
+
+          
+
+        
+
+         <button class="handlekurv-knapp" id="aapneKurv">🛒 Vis handlekurv</button>
+
+            <div class="side-vindu" id="handlekurvVindu">
+                <button class="lukk-knapp" id="lukkKurv">&times;</button>
+                <h2>Din Handlekurv</h2>
+                <p>Kurven er tom...</p>
+            </div>
+
+
+
+    </header>
+
+  
 
     <!-- JAVASCRIPT: Logikken som lytter etter klikk -->
     <script>
@@ -387,7 +454,97 @@ hamburger.addEventListener('click', () => {
     <br>
     <br>
 
+    <!--Forsøk på searchbar endring-->
+
+    <style>
+        
+        .search-wrapper {
+            position: relative;
+            display: inline-block;
+            width: 400px;
+            height: 60px;
+
+        }
+
+        .search-bg-image {
+            width: 50%;
+            height: 30%;
+            display: block;
+            object-fit: cover;
+            pointer-events: none; 
+        }
+
+        .invisible-search-form {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+        }
+
+        .invisible-input {
+            flex:1;
+            height: 100%;
+            background:transparent;
+            border:none;
+            outline:none;
+            padding: 0 20px;
+            font-size: 16px;
+            color: #2c1d1d;
+        }
+
+        .invisible-submit {
+            width: 90px;
+            height: 100%;
+            background: transparent;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+
+
+    <div class="search-wrapper">
+        <img src="Bilder/SearchBar.jpg" alt="" class="search-bg-image">
+
+        <form id="" class="">
+            <input
+            type="search"
+            id="searchInput"
+            class="invisible-input"
+            placeholder="...Search..."
+            aria-label="Search"
+            autocomplete="off"
+
+            >
+            <button type="submit" class="invisible-submit" aria-label="Submit search"></button>
+        </form>
+    </div>
+
+    <script>
+        const searchForm = document.getElementById('searchForm');
+        const searchInput = document.getElementById('searchInput');
+
+        searchForm.addEventListener('submit', function(event) {
+            event.preventDefault();
+            const query = searchInput.value.trim();
+
+            if (query) {
+                console.log('Searching for:', query);
+                // Replace with your actual search logic or redirect:
+                // window.location.href = '/search?q=${encodeURIComponent(query)}';
+            }
+
+
+        });
+    </script>
+
     <img src="Bilder/SearchBar.jpg" style="width: 170px; font-size: 70px;">
+
+
+    <!--SearchbarEnd-->
+
     <img src="Bilder/MenuSVG.jpg" style="width: 50px;">
     <img src="Bilder/SearchIcon.jpg" style="width: 40px;">
 
@@ -728,6 +885,35 @@ hamburger.addEventListener('click', () => {
 
     </header>
 
+    <nav class="navbar"> 
+
+        <img class="logo" src= alt="Logo"> 
+
+        <a class="navbutton" href="#">Forside</a> 
+
+        <a class="navbutton" href="#">Prosjekter</a> 
+
+        <a class="navbutton" href="#">Kontakt</a> 
+
+    </nav> 
+
+    <h1>Bildegalleri</h1> 
+
+     <div class="container"> 
+
+        <div><img class="ContIMG" src="Bilder/bilde1.jpg" alt="Bilde 1"></div> 
+
+        <div><img class="ContIMG" src="Bilder/bilde2.jpg" alt="Bilde 2"></div> 
+
+        <div><img class="ContIMG" src="Bilder/bilde3.jpg" alt="Bilde 3"></div> 
+
+        <div><img class="ContIMG" src="Bilder/bilde4.jpg" alt="Bilde 4"></div> 
+
+    </div>
+
+
+
+
     <main>
         <section>
 
@@ -741,6 +927,8 @@ hamburger.addEventListener('click', () => {
 
 
         </article>
+
+        
 
     </main>
 
