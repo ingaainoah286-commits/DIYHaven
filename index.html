@@ -16,7 +16,8 @@
         background-color: rgb(219, 199, 175);
         margin: 0;
         padding: 0;
-        min-height: 100vh;
+        height:100px;
+        width:350px;
 
     }
 
@@ -37,6 +38,16 @@
         background-size: cover;
         min-height: 100vh;
         margin: 0;
+
+    }
+
+    .center {
+        width: 100%;
+        display: flex;
+        gap:16px;
+        justify-content: flex-start;
+        align-items: center;
+        flex-wrap: wrap;
 
     }
 
@@ -111,12 +122,12 @@
 
     .searchbar .body {
 
-        height: 100vh;
-        margin: 0;
+        height: 50px;
+        margin: 50px;
         display: flex;
         justify-content: center;
         align-items: center;
-        background: #e2cece91;
+        background: #d1bebe91;
         
     }
 
@@ -146,6 +157,21 @@
 
     }
 
+     .invisible-search-form {
+
+        background: transparent;
+        border: none;
+        outline: none;
+        box-shadow: none;
+        appearance: none;
+        -webkit-appearance: none;
+        font:inherit;
+        color: inherit;
+        padding: 0;
+
+    }
+
+    
     .searchbar .magnifier {
         position: absolute;
         left: 15px;
@@ -164,6 +190,8 @@
         color: #36383d;
 
     }
+
+   
 
     .container {
         color:#36383d;
@@ -185,7 +213,7 @@
 
     /* 1. STYLING AV SELVE NETTSIDEN & KNAPPEN */
     body {
-        font-family: Arial, sans-serif;
+        font-family:Georgia, 'Times New Roman', Times, serif;
         margin: 0;
         padding: 20px;
     }
@@ -259,8 +287,8 @@
   left: -100%; /* Gjemmer menyen utenfor skjermen */
   width: 250px;
   height: 100vh;
-  background-color: #fff;
-  box-shadow: 2px 0 5px rgba(0,0,0,0.2);
+  background-color: #e7caca;
+  box-shadow: 2px 0 5px rgba(26, 25, 25, 0.2);
   transition: left 0.3s ease; /* Gjøre overgangen glatt */
   padding-top: 60px;
 }
@@ -304,6 +332,24 @@
     -ms-flex-align:baseline;
 }
 
+.headernav {
+
+    height:90px;
+    width: 1200px;
+    background-color: #886e6e;
+    border-radius:10%;
+    display: flex;
+    align-items:center;
+    justify-content: end;
+    gap:15px;
+    padding: 10px 20px;
+
+
+    
+    
+
+}
+
 
 
 
@@ -320,12 +366,9 @@
 
 
 
-    <div class="layout"></div>
-    <div class="grid-container"></div>
+   <!--Add here another auto-scroll navbar that is thiner, with bold notice.-->
 
-   <div class="page-container">
 
-    <div class="content-side">
 
     </div>
    </div>
@@ -335,19 +378,58 @@
           <!-- HTML: Elementene våre -->
 
 
-          <img src="EgneBilder/DivHaven_Header.png">
+          <img src="EgneBilder/DivHaven_Header.png" width="1250" height="115">
 
-          
+          <nav class="headernav">
+                <!--Må flexes-->
+                <div class="center" >
+                    <div class="headercenter">
+                        <div class="logo">
+                            DIYHaven
+                            <label for="menu"></label>
+                        </div>
+                        <div>
+                            <a href="SignIn.html" class="item">Signer</a>
+                        </div>
+                    </div>
+                </div>
+                <br>
+                <button class="handlekurv-knapp" id="aapneKurv">🛒 Vis handlekurv</button>
+                <div class="side-vindu" id="handlekurvVindu">
+                    <button class="lukk-knapp" id="lukkKurv">&times;</button>
+                    <h2>Din Handlekurv</h2>
+                    <p>Kurven er tom...</p>
+                </div>
+                <br>
+                <br>
+                <!--4.Hamburger Menu-->
+                    <!-- Hamburger-knapp -->
+                    <button class="hamburger" id="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                    <br>
+                    <br>
+                    <!-- Selve menyen -->
+                    <nav class="navmeny" id="navMeny">
+                        <ul>
+                            <button class="lukk-Knapp2" id="LukkMeny">x</button>
+                            <br>
+                            <br>
 
-        
+                            <li><a href="#">Hjem</a></li>
+                            <li><a href="#">Om oss</a></li>
+                            <li><a href="#">Tjenester</a></li>
+                            <li><a href="#">Kontakt</a></li>
+                            <a href="Handlekurv.html" class="item">Handlekurv</a>
 
-         <button class="handlekurv-knapp" id="aapneKurv">🛒 Vis handlekurv</button>
+                        </ul>
+                    </nav>
+    
+            </nav>
+            
 
-            <div class="side-vindu" id="handlekurvVindu">
-                <button class="lukk-knapp" id="lukkKurv">&times;</button>
-                <h2>Din Handlekurv</h2>
-                <p>Kurven er tom...</p>
-            </div>
 
 
 
@@ -377,32 +459,12 @@
     
     <!--3.Sign In button-->
 
-    <!--4.Hamburger Menu-->
-
-    <!-- Hamburger-knapp -->
-<button class="hamburger" id="hamburger">
-  <span></span>
-  <span></span>
-  <span></span>
-</button>
-
-<!-- Selve menyen -->
-<nav class="nav-meny" id="navMeny">
-  <ul>
-    <li><a href="#">Hjem</a></li>
-    <li><a href="#">Om oss</a></li>
-    <li><a href="#">Tjenester</a></li>
-    <li><a href="#">Kontakt</a></li>
-    <a href="Handlekurv.html" class="item">Handlekurv</a>
-    <li>lukk-knapp</li>
-
-  </ul>
-</nav>
+   
 
 <script>
     // Hent elementene fra HTML
 const hamburger = document.getElementById('hamburger');
-const navMeny = document.getElementById('navMeny');
+const navmeny1 = document.getElementById('navMeny');
 
 // Lytt etter klikk på hamburger-knappen
 hamburger.addEventListener('click', () => {
@@ -411,44 +473,22 @@ hamburger.addEventListener('click', () => {
   navMeny.classList.toggle('aktiv');
 });
 
+lukkKnapp2.addeventListener('click', () => {
+    navMeny.classList.remove('aktiv');
+})
+
 </script>
 
-  <!--Må flexes-->
-
-    <div class="center" >
-        <div class="headercenter">
-            
-
-            <div class="logo">
-                DIYHaven
-                <label for="menu"></label>
-             </div>
-
-          <div>
-             
-             <a href="SignIn.html" class="item">Signer</a>
-        
-
-            </div>
-
-
-        </div>
-    </div>
-
-    
-    
-
-   
-
-   
 
     <!--Status, som skal liggsom ha div klasser, det er deler i en nettside som ser ut som maleri vinduer.
     div classene kan også se ut som header, footer, og main, men de er ikke lik som, fordi.... Videre....-->
 
     <div class="item1" style="height:115px; background-image:url(); background-size: contain; background-repeat: no-repeat; background-position: center; overflow: hidden;">
    
-    <img src="Bilder/CamillaTe.gif" style="width:200px; height: 115px"; float:center; padding:7px;>
-     <img src="Bilder/AmbientTerrase.gif" style="width:523px; height:115px" >
+    <img src="Bilder/CamillaTe.gif" style="width:200px; height: 105px"; float:center; padding:7px;>
+     <img src="Bilder/AmbientTerrase.gif" style="width:523px; height:105px" >
+     <img src="Bilder/CamillaTe.gif" style="width:200px; height: 105px"; float:center; padding:7px;>
+     <img src="Bilder/CamillaTe.gif" style="width:200px; height: 105px"; float:center; padding:7px;>
     </div>
 
     <br>
@@ -461,8 +501,8 @@ hamburger.addEventListener('click', () => {
         .search-wrapper {
             position: relative;
             display: inline-block;
-            width: 400px;
-            height: 60px;
+            width: 250px;
+            height: 35px;
 
         }
 
@@ -482,6 +522,9 @@ hamburger.addEventListener('click', () => {
             height: 100%;
             display: flex;
             align-items: center;
+            background:#8b073e;
+            background-image:none;
+            
         }
 
         .invisible-input {
@@ -506,19 +549,24 @@ hamburger.addEventListener('click', () => {
 
 
     <div class="search-wrapper">
-        <img src="Bilder/SearchBar.jpg" alt="" class="search-bg-image">
+        
 
-        <form id="" class="">
+
+        <form id="" class="invisible-search-form">
+            
             <input
             type="search"
             id="searchInput"
             class="invisible-input"
             placeholder="...Search..."
             aria-label="Search"
-            autocomplete="off"
+            autocomplete="off">
 
-            >
+            
+            
+                        
             <button type="submit" class="invisible-submit" aria-label="Submit search"></button>
+
         </form>
     </div>
 
@@ -540,37 +588,36 @@ hamburger.addEventListener('click', () => {
         });
     </script>
 
-    <img src="Bilder/SearchBar.jpg" style="width: 170px; font-size: 70px;">
+    
 
 
     <!--SearchbarEnd-->
 
-    <img src="Bilder/MenuSVG.jpg" style="width: 50px;">
-    <img src="Bilder/SearchIcon.jpg" style="width: 40px;">
+   
 
     <div class="wrapper">
         <div class="produkt">
-            <img src="/Bilder/Fairy puppy.jpg">
+            <img src="/Bilder/Fairy puppy.jpg" width="110" height="110">
             <span>Produkt-1</span>
         </div>
         <div class="produkt">
-            <img src="/Bilder/spidercat.jpg">
+            <img src="/Bilder/spidercat.jpg" width="110" height="120">
             <span>Produkt-2</span>
         </div>
         <div class="produkt">
-            <img src="/Bilder/Spidercostume.jpg">
+            <img src="/Bilder/Spidercostume.jpg" width="110" height="110">
             <span>Produkt-3</span>
         </div>
         <div class="produkt">
-            <img src="/Bilder/bachiwawa.jpg">
+            <img src="/Bilder/bachiwawa.jpg" width="110" height="110">
             <span>Produkt-4</span>
         </div>
         <div class="produkt">
-             <img src="/Bilder/CaperucitaGata.jpg">
+             <img src="/Bilder/CaperucitaGata.jpg" width="110" height="110">
             <span>Produkt-5</span>
         </div>
         <div class="produkt"> 
-            <img src="/Bilder/chibrrbrr.jpg">
+            <img src="/Bilder/chibrrbrr.jpg" width="110" height="110">
             <span>Produkt-6</span>
         </div>
     </div>
@@ -586,10 +633,6 @@ hamburger.addEventListener('click', () => {
 
     joijoij
 
-    <section class="flex items-center">
-
-   
-    <section class="flex justify-center">
 
          <!--left and right padding-->
         <!--left: Menu burger-->
@@ -619,7 +662,6 @@ hamburger.addEventListener('click', () => {
 
                                 </label>
                                 <input placeholder="Search" class="rounded-[10px] border-gray-50 lg: :border-secondary w-full focus:border-hover border-2 border-solid py-2 px-10 text-base text-base text-seondary font-bold placeholder:text-secondary placeholder:font-bold outline-none" id="search-input" role="combobox" type="text" aria-expanded="false" aria-autocomplete="list" data-headlessui-statevalue>
-
 
                                 <div class="container"></div>
                                 <div class="input"></div>
@@ -887,7 +929,7 @@ hamburger.addEventListener('click', () => {
 
     <nav class="navbar"> 
 
-        <img class="logo" src= alt="Logo"> 
+        <img class="logo" src="Bilder/logo.png.webp" alt="Logo"> 
 
         <a class="navbutton" href="#">Forside</a> 
 

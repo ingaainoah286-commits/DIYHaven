@@ -6,10 +6,7 @@ body {
     background: rgb(174, 149, 199);
 }
 
-center {
-    width: 100%;
 
-}
 
 .navbar {
 
@@ -50,7 +47,7 @@ center {
 
 .navbutton:hover { 
 
-    background-color: #cccccc; 
+    background-color: #614747; 
 
 } 
 
